@@ -30,7 +30,7 @@ const profile = {
   location: 'Kochi, Kerala, India',
   github: 'https://github.com/anandus2002',
   linkedin: 'https://www.linkedin.com/in/anandu--s',
-  resume: '/ANANDU_S_CV.pdf',
+  resume: './ANANDU_S_CV.pdf',
   summary:
     'Motivated and detail-oriented software developer with a strong foundation in computer science, hands-on experience across Python, JavaScript, PHP, React, Laravel, Django, and a growing data science toolkit.',
 };
