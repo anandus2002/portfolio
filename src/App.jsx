@@ -56,7 +56,7 @@ const education = [
     period: '2020 - 2024',
     title: 'B.Tech in Computer Science Engineering',
     place: 'Mar Baselios Institute of Technology and Science',
-    detail: 'Nellimattam, Ernakulam, Kerala, India - CGPA 6.65',
+    detail: 'Nellimattam, Ernakulam, Kerala, India',
   },
   {
     period: '2018 - 2020',
@@ -77,8 +77,6 @@ const skills = [
   { name: 'JavaScript', level: 86, type: 'Language' },
   { name: 'HTML/CSS', level: 90, type: 'Frontend' },
   { name: 'React.js', level: 84, type: 'Frontend' },
-  { name: 'PHP', level: 72, type: 'Backend' },
-  { name: 'Laravel', level: 70, type: 'Backend' },
   { name: 'Django', level: 78, type: 'Backend' },
   { name: 'MySQL', level: 82, type: 'Database' },
   { name: 'Pandas', level: 82, type: 'Data' },
